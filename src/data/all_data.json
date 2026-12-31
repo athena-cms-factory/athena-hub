@@ -416,13 +416,6 @@
       "image": "hero-1770476346310.jpeg"
     },
     {
-      "name": "Karel Portfolio",
-      "category": "Portfolio",
-      "description": "Persoonlijke portfolio-site met een sterk mobiel ontwerp en vlotte laadtijd.",
-      "link": "https://athena-cms-factory.github.io/karel-portfolio-v9",
-      "image": "showcase-karel-portfolio-v9.webp"
-    },
-    {
       "name": "De Schaar",
       "category": "Beauty & Wellness",
       "description": "Een moderne website voor kapsalons met focus op sfeer en team-presentatie.",
@@ -463,13 +456,6 @@
       "description": "Prachtige productcatalogus voor lokale winkels met bestelmogelijkheid via e-mail.",
       "link": "https://athena-cms-factory.github.io/auto-bakery-final",
       "image": "showcase-demo-bakkerij.jpg"
-    },
-    {
-      "name": "KDC Test Shop",
-      "category": "Webshop",
-      "description": "Demo-webshop gebouwd met Athena CMS Factory.",
-      "link": "https://athena-cms-factory.github.io/kdc-test-shop",
-      "image": "showcase-kdc-test-shop.jpg"
     }
   ],
   "site_settings": [
