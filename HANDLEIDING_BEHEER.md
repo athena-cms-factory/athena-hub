@@ -1,24 +1,21 @@
 # 📘 Handleiding: athena-hub
 
 **Type Website:** athena-cms-factory-promo
-**Status:** Live & Beheerbaar via Google Sheets
+**Status:** Live — inhoud in JSON-bestanden in deze repo (`src/data/*.json`), geen Google Sheet meer.
 
 ---
 
 ## 1. Snelstart: Een wijziging publiceren
-Uw website is gekoppeld aan een Google Sheet. Alles wat u daar aanpast, komt op de site.
+Alle inhoud van de site staat in JSON-bestanden onder `src/data/` in deze repository (bijv. `src/data/showcase.json`, `src/data/hero.json`). De build (`scripts/sync-data.cjs` + Vite) leest uitsluitend die bestanden.
 
-1.  **Aanpassen:** Doe uw wijzigingen in de Google Sheet (teksten, prijzen, etc.).
-2.  **Opslaan:** Google slaat dit automatisch op.
-3.  **Publiceren:** Klik in het menu bovenaan op **🚀 Athena CMS** > **Website Live Zetten**.
-4.  **Klaar:** Wacht ongeveer 2 minuten. Ververs uw website om het resultaat te zien.
-
-> **Tip:** Wilt u een nieuwe regel beginnen binnen één cel? Gebruik **Alt + Enter**.
+1.  **Aanpassen:** Bewerk het JSON-bestand van de sectie in `src/data/` (teksten, prijzen, etc.).
+2.  **Publiceren:** Commit en push naar `main`. GitHub Actions bouwt en deployt automatisch.
+3.  **Klaar:** Wacht enkele minuten tot de deploy klaar is. Ververs uw website om het resultaat te zien.
 
 ---
 
 ## 2. De Inhoud beheren
-De tabbladen onderaan uw Google Sheet bepalen de structuur van uw website. Hieronder vindt u een overzicht van alle beschikbare tabbladen en de betekenis van elke kolom.
+De JSON-bestanden in `src/data/` bepalen de structuur van uw website (één bestand per sectie, bijv. `showcase.json`). Hieronder vindt u een overzicht van alle beschikbare bestanden en de betekenis van elk veld.
 
 ### Tabblad: `site_settings`
 
